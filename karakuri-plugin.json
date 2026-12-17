@@ -1,7 +1,7 @@
 {
   "id": "homeassistant",
   "name": "Home Assistant",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "apiVersion": 1,
   "description": "Home Assistant の機器一覧・状態取得・サービス一覧・操作を提供します（鍵の操作禁止に対応）",
   "entry": "./src/index.ts",

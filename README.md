@@ -26,8 +26,8 @@ karakuri 向けの Home Assistant 連携外部プラグインです（Issue #8 �
 2. 次のどちらかで導入します（`~/.karakuri/plugins/homeassistant/` に展開され、即座に有効になります）：
    - **Git URL**: `https://github.com/KarakuriAgent/karakuri-home-assistant-plugin.git` を入力して「導入して有効にする」
    - **ZIP アップロード**: このフォルダを ZIP にまとめてアップロードして「導入して有効にする」
-3. 設定画面の「道具」から「Home Assistant」を追加し、接続先 URL と Long-Lived Access Token を登録します。
-4. 家管理マンなどの Bot の編集画面で、使う道具（`ha_list_entities` / `ha_get_state` / `ha_list_services` / `ha_call_service`）を選びます。
+3. そのままプラグインカードの「プラグイン設定」で、接続先 URL・Long-Lived Access Token・鍵禁止の設定を入力して保存します（保存時に疎通確認と道具一覧の取得が自動で走ります）。
+4. 設定画面の「道具」で必要に応じて承認・禁止ルールや絞り込みを調整し、家管理マンなどの Bot の編集画面で使う道具（`ha_list_entities` / `ha_get_state` / `ha_list_services` / `ha_call_service`）を選びます。
 
 ### 方法 2：手元の開発フォルダを直接参照する（開発用）
 
